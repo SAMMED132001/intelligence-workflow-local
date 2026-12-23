@@ -1,0 +1,118 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Philosopher:wght@400;700&display=swap');
+
+
+@import url('https://fonts.googleapis.com/css2?family=Philosopher:wght@400;700&family=Asap+Condensed:wght@400;600&family=Inter:wght@400;500&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  font-family: 'Inter', sans-serif;
+}
+
+
+body {
+  font-family: 'Ubuntu', sans-serif;
+}
+
+/* Smooth scrolling */
+.smooth-scroll {
+  scroll-behavior: smooth;
+}
+
+/* Hide scrollbar */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar (Firefox) */
+.hide-scrollbar {
+  scrollbar-width: none;
+}
+
+/* Optional: prevent layout shift */
+.hide-scrollbar {
+  -ms-overflow-style: none; /* IE */
+}
+
+body {
+  overflow: hidden;
+}
+
+/* Dark mode scrollbar */
+.dark ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #101828;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+@media (max-width: 1023px) {
+  .app-page-content {
+    min-width: 0;
+  }
+
+  .app-page-content :where(.flex, .grid) > * {
+    min-width: 0;
+  }
+
+  .app-page-content :where(img, video, canvas, iframe) {
+    max-width: 100%;
+  }
+
+  .app-page-content :where(input, select, textarea) {
+    max-width: 100%;
+  }
+
+  .app-page-content :where(pre) {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  .app-page-content :where(h1, h2, h3, p, td, th) {
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 767px) {
+  .app-page-content :where(table) {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+  }
+
+  .app-page-content :where([role="dialog"], [role="alertdialog"]) {
+    max-width: calc(100vw - 2rem);
+    max-height: calc(100dvh - 2rem);
+    overflow-y: auto;
+  }
+}
+
+@media (max-width: 767px) and (max-height: 600px) {
+  body {
+    overflow-y: auto;
+  }
+}
+
+@media (max-width: 1023px) {
+  .toast-container-bottom {
+    bottom: calc(4.5rem + env(safe-area-inset-bottom)) !important;
+    left: 0.75rem !important;
+    right: 0.75rem !important;
+  }
+}
+ 
